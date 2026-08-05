@@ -2,7 +2,7 @@
 
 ## The website link
 
-https://penguins-habit-tracker-mpwptxqm4sumzv3xketbnf.streamlit.app
+https://penguin-habit-tracker-bstwdj9zixjxthntdyjdc4.streamlit.app
 
 ## The video that explains how the website works link
 
